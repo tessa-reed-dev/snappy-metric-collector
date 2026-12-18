@@ -1,0 +1,13 @@
+# tessa-reed-dev local ignores (4c4c27)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+coverage.xml
+*.log
+.coverage
